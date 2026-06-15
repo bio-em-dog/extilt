@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" rx="14" fill="#f0f0f0"/>
+  <!-- Image grid (4x4 thumbnails) -->
+  <g fill="#c0c0c0" stroke="#f0f0f0" stroke-width="2">
+    <!-- Row 1: first two marked red -->
+    <rect x="12" y="12" width="16" height="16" rx="2" fill="#e94560"/>
+    <rect x="30" y="12" width="16" height="16" rx="2" fill="#e94560"/>
+    <rect x="48" y="12" width="16" height="16" rx="2"/>
+    <rect x="66" y="12" width="16" height="16" rx="2"/>
+    <!-- Row 2 -->
+    <rect x="12" y="30" width="16" height="16" rx="2"/>
+    <rect x="30" y="30" width="16" height="16" rx="2"/>
+    <rect x="48" y="30" width="16" height="16" rx="2"/>
+    <rect x="66" y="30" width="16" height="16" rx="2"/>
+    <!-- Row 3 -->
+    <rect x="12" y="48" width="16" height="16" rx="2"/>
+    <rect x="30" y="48" width="16" height="16" rx="2"/>
+    <rect x="48" y="48" width="16" height="16" rx="2"/>
+    <rect x="66" y="48" width="16" height="16" rx="2"/>
+    <!-- Row 4: last two marked red -->
+    <rect x="12" y="66" width="16" height="16" rx="2"/>
+    <rect x="30" y="66" width="16" height="16" rx="2"/>
+    <rect x="48" y="66" width="16" height="16" rx="2" fill="#e94560"/>
+    <rect x="66" y="66" width="16" height="16" rx="2" fill="#e94560"/>
+  </g>
+</svg>

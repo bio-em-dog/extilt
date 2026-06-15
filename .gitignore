@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+*.egg
+
+# Node / Vite
+node_modules/
+.vite/
+frontend/dist/
+
+# Runtime data (keep the readme file)
+data/*
+!data/DATA_STORED_HERE.txt
+logs/
+.running.pids
+
+# Test artifacts
+test-results/
+playwright-report/
+.pytest_cache/
+backend/test-results/
+frontend/test-results/
+frontend/e2e/*.png
+e2e/
+
+# Environment
+extilt.env
+extilt.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
